@@ -1,6 +1,6 @@
 Welcome to the sc-900 wiki!
 
-
+Module 1
 
 https://www.microsoft.com/en-ww/security/business/zero-trust
 
@@ -9,3 +9,23 @@ https://docs.microsoft.com/en-us/security/zero-trust/
 
 CAF
 https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/strategy
+
+ Module 2
+https://docs.microsoft.com/en-us/learn/paths/describe-capabilities-of-microsoft-identity-access/
+
+AD DS VS AAD
+https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-compare-azure-ad-to-ad
+
+Azure AD registered devices
+https://docs.microsoft.com/en-us/azure/active-directory/devices/concept-azure-ad-register
+
+Hybrid Azure AD joined devices
+https://docs.microsoft.com/en-us/azure/active-directory/devices/concept-azure-ad-join-hybrid
+
+
+https://docs.microsoft.com/en-us/azure/active-directory-b2c/overview
+
+hybrid identity
+https://docs.microsoft.com/en-us/azure/active-directory/hybrid/whatis-hybrid-identity
+
+https://docs.microsoft.com/en-us/azure/active-directory/hybrid/#:~:text=Microsoft's%20identity%20solutions%20span%20on,We%20call%20this%20hybrid%20identity.
