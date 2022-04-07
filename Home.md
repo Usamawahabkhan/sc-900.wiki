@@ -46,4 +46,6 @@ https://docs.microsoft.com/en-us/azure/frontdoor/front-door-overview
 https://k21academy.com/microsoft-azure/az-303/azure-front-door-vs-application-gateway-vs-load-balancer/
 
 
+azure security Benchmark
+https://docs.microsoft.com/en-us/azure/security/benchmarks/
 
