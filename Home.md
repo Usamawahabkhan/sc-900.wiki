@@ -1,4 +1,6 @@
 Welcome to the sc-900 wiki!
+General 
+
 
 Module 1
 
@@ -34,3 +36,11 @@ hybrid identity
 https://docs.microsoft.com/en-us/azure/active-directory/hybrid/whatis-hybrid-identity
 
 https://docs.microsoft.com/en-us/azure/active-directory/hybrid/#:~:text=Microsoft's%20identity%20solutions%20span%20on,We%20call%20this%20hybrid%20identity.
+
+firewall 
+https://docs.microsoft.com/en-us/azure/firewall/integrate-lb
+
+frontdoor 
+https://docs.microsoft.com/en-us/azure/frontdoor/front-door-overview
+
+https://k21academy.com/microsoft-azure/az-303/azure-front-door-vs-application-gateway-vs-load-balancer/
