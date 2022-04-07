@@ -50,3 +50,7 @@ azure security Benchmark
 https://docs.microsoft.com/en-us/azure/security/benchmarks/
 
 https://docs.microsoft.com/en-us/learn/modules/describe-information-protection-governance-capabilities-microsoft-365/7-describe-records-management
+
+
+
+Lab https://github.com/MicrosoftLearning/SC-900-Microsoft-Security-Compliance-and-Identity-Fundamentals/tree/master/Instructions
