@@ -49,3 +49,4 @@ https://k21academy.com/microsoft-azure/az-303/azure-front-door-vs-application-ga
 azure security Benchmark
 https://docs.microsoft.com/en-us/azure/security/benchmarks/
 
+https://docs.microsoft.com/en-us/learn/modules/describe-information-protection-governance-capabilities-microsoft-365/7-describe-records-management
