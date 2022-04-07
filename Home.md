@@ -16,6 +16,9 @@ https://docs.microsoft.com/en-us/learn/paths/describe-capabilities-of-microsoft-
 AD DS VS AAD
 https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/active-directory-compare-azure-ad-to-ad
 
+vidoe Azure Ad accsess
+https://youtu.be/kDRjQQ22Wkk
+
 Azure AD registered devices
 https://docs.microsoft.com/en-us/azure/active-directory/devices/concept-azure-ad-register
 
